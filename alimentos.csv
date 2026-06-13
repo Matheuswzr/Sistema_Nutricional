@@ -1,0 +1,31 @@
+Nome,Categoria,Calorias,Proteinas,Carboidratos,Gorduras,Lactose,Vegano
+Banana,Fruta,89,1.1,22.8,0.3,Nao,Sim
+Maca,Fruta,52,0.3,14,0.2,Nao,Sim
+Laranja,Fruta,47,0.9,12,0.1,Nao,Sim
+Manga,Fruta,60,0.8,15,0.4,Nao,Sim
+Abacaxi,Fruta,50,0.5,13,0.1,Nao,Sim
+Morango,Fruta,32,0.7,7.7,0.3,Nao,Sim
+Uva,Fruta,69,0.7,18,0.2,Nao,Sim
+Mamao,Fruta,43,0.5,11,0.3,Nao,Sim
+Batata Inglesa,Legume,77,2,17,0.1,Nao,Sim
+Batata Doce,Legume,86,1.6,20,0.1,Nao,Sim
+Cenoura,Legume,41,0.9,10,0.2,Nao,Sim
+Brocolis,Legume,34,2.8,7,0.4,Nao,Sim
+Alface,Verdura,15,1.4,2.9,0.2,Nao,Sim
+Tomate,Legume,18,0.9,3.9,0.2,Nao,Sim
+Arroz Branco,Cereal,130,2.7,28,0.3,Nao,Sim
+Feijao,Cereal,76,4.8,14,0.5,Nao,Sim
+Aveia,Cereal,389,17,66,7,Nao,Sim
+Pao Integral,Cereal,247,13,41,4.2,Nao,Sim
+Frango,Carne,165,31,0,3.6,Nao,Nao
+Carne Bovina,Carne,250,26,0,15,Nao,Nao
+Peixe,Carne,206,22,0,12,Nao,Nao
+Ovo,Proteina,155,13,1.1,11,Nao,Nao
+Ricota,Laticinio,140,11,3,9,Sim,Nao
+Queijo Coalho,Laticinio,320,22,3,26,Sim,Nao
+Leite Integral,Laticinio,61,3.2,4.8,3.3,Sim,Nao
+Iogurte Natural,Laticinio,63,5.5,4.7,3.3,Sim,Nao
+Tofu,P. Vegetal,76,8,1.9,4.8,Nao,Sim
+Grao de Bico,Leguminosa,164,8.9,27,2.6,Nao,Sim
+Lentilha,Leguminosa,116,9,20,0.4,Nao,Sim
+Amendoim,Oleaginosa,567,26,16,49,Nao,Sim
